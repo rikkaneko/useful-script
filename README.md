@@ -253,6 +253,18 @@ Basic Usage
 fail2ban-from-log.sh nginx.log nginx-nonhttp nginx-banip
 ```
 
+## hfd
+
+Download specific files from huggingface
+
+### Usage
+
+Basic Usage
+
+```bash
+hfd.sh unsloth/gemma-4-31B-it-GGUF --include gemma-4-31B-it-Q6_K.gguf
+```
+
 ## License
 
 GPLv3
